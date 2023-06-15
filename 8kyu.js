@@ -41,3 +41,17 @@ function problem(x) {
 }
 
 
+
+// Training JS #7: if..else and ternary operator
+
+function saleHotdogs(n) {
+    return (n<5) ? n* 100 : (n >=10) ? n*90 : n* 95
+}
+
+
+
+// Simple Fun #1: Seats in Theater
+
+function seatsInTheater(nCols, nRows, col, row) {
+    return (nCols -col +1) * (nRows -row)
+}
