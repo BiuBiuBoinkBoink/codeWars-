@@ -31,3 +31,13 @@ function generateRange(min, max, step){
 function getRealFloor(n) {
    return (n >= 13) ? n-2 : (n > 0) ? n-1 : n 
 }
+
+
+
+// Make a function that returns the value multiplied by 50 and increased by 6. If the value entered is a string it should return "Error".
+
+function problem(x) {
+    return typeof x == "string" ? "Error" : (x * 50) + 6
+}
+
+
