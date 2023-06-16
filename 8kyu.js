@@ -109,3 +109,13 @@ function howManyDalmatians(number){
     
   return respond
 }
+
+
+// Exclamation marks series #11: Replace all vowel to exclamation mark in the sentence
+
+// Description:
+// Replace all vowel to exclamation mark in the sentence. aeiouAEIOU is vowel.
+
+function replace(s) {
+    let vowels = ['a', 'e', 'i']
+}
