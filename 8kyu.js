@@ -55,3 +55,57 @@ function saleHotdogs(n) {
 function seatsInTheater(nCols, nRows, col, row) {
     return (nCols -col +1) * (nRows -row)
 }
+
+// Debugging sayHello function
+// The starship Enterprise has run into some problem when creating a program to greet everyone as they come aboard. It is your job to fix the code and get the program working again!
+
+// Example output:
+
+// Hello, Mr. Spoc
+
+function sayHello(name) {
+    return `Hello, ${name}`
+  }
+
+
+//   Triple Trouble
+//   Create a function that will return a string that combines all of the letters of the three inputed strings in groups. Taking the first letter of all of the inputs and grouping them next to each other. Do this for every letter, see example below!
+
+//   E.g. Input: "aa", "bb" , "cc" => Output: "abcabc"
+
+//   Note: You can expect all of the inputs to be the same length.
+
+
+function tripleTrouble (one, two, three){
+    let str = ''
+    for(let i=0; i < one.length; i++) {
+        str += one[i] + two[i] + three[i]
+    }
+    return str 
+}
+
+// Write a function that always returns 5
+
+// Sounds easy right? Just bear in mind that you can't use any of the following characters: 0123456789*+-/
+
+function unusualFive() {
+    return 'Spock'.length
+}
+
+// 101 Dalmatians - squash the bugs, not the dogs!
+// Your friend has been out shopping for puppies (what a time to be alive!)... He arrives back with multiple dogs, and you simply do not know how to respond!
+
+// By repairing the function provided, you will find out exactly how you should respond, depending on the number of dogs he has.
+
+// The number of dogs will always be a number and there will always be at least 1 dog.
+
+
+
+function howManyDalmatians(number){ 
+  
+    var dogs = ["Hardly any", "More than a handful!", "Woah that's a lot of dogs!", "101 DALMATIANS!!!"];
+    
+    var respond = (number <= 10) ? dogs[0] : (number <= 50) ? dogs[1] : (number == 101) ?  dogs[3] : dogs[2]
+    
+  return respond
+}
