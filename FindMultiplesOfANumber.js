@@ -8,12 +8,13 @@ If you can, try writing it in only one line of code.
 */
 
 
+
 function findMultiples(integer, limit) {
     const result = []
-
-    for (let i = 1; i<=limit; i++) { 
-        result.push(i);
+  
+    for (let i = integer; i <= limit; i += integer) {
+      result.push(i)
     }
-
-    return result 
-}
+  
+    return result
+  }
